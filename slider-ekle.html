@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Slider</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar bg-dark border-bottom border-body navbar-expand-lg" data-bs-theme="dark">
+            <div class="container">
+                <a href="index.html" class="navbar-brand">Admin</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a href="kategori.html" class="nav-link">Kategori</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="urun.html" class="nav-link">Məhsul</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="slider.html" class="nav-link active">Slayder</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="role.html" class="nav-link">İcazələr</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="kullanici.html" class="nav-link">İstifadəçi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="sifaris.html" class="nav-link">Sifariş</a>
+                        </li>
+                    </ul>
+
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Mubariz Imanov</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-item">Hesabim</a></li>
+                                <li><a href="#" class="dropdown-item">Cikis</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link">Giriş</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="register.html" class="nav-link">Hesab yarat</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                        <h5 class="card-title mb-0 fw-bold">Slider Ekle</h5>
+
+                        <a href="slider-ekle.html" class="btn btn-sm btn-primary rounded-3">
+                            <i class="fa-solid fa-list me-1"></i> Əlavə et
+                        </a>
+                    </div>
+
+                    <div class="card-body">
+                        <form>
+
+                            <!-- Mövcud şəkil -->
+                            <div class="row mb-3">
+                                <label for="SliderResimi" class="col-sm-2 col-form-lable">Movcud Resim</label>
+                                <div class="col-sm-10">
+                                    <img src="img/slider-1.jpeg" alt="" class="img-fluid rounded">
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <label for="SliderBaslik" class="col-sm-2 col-form-lable">Baslig</label>
+                                <div class="col-sm-10">
+                                    <input type="text" id="SliderBaslik" class="form-control">
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <label for="sliderAciglama" class="col-sm-2 col-form-lable">Aciglama</label>
+                                <div class="col-sm-10">
+                                    <textarea id="sliderAciglama" rows="3" class="form-control"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="Resim" class="col-sm-2 col-form-lable">Resim</label>
+                                <div class="col-sm-10">
+                                    <input type"file" id="Resim" class="form-control">
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <label for="Index" class="col-sm-2 col-form-lable">Index</label>
+                                <div class="col-sm-10">
+                                    <input type="number" id="Index" class="form-control">
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <label for="Aktiv" class="col-sm-2 col-form-lable">Aktiv</label>
+                                <div class="col-sm-10">
+                                    <input type"checkbox" id="Aktiv" class="form-check-input">
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-sm-10 offset-sm-2">
+                                    <button type="submit" class="btn btn-primary">Kaydet</button>
+                                </div>
+                            </div>
+
+
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+        integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>

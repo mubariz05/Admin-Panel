@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Kategori</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar bg-dark border-bottom border-body navbar-expand-lg" data-bs-theme="dark">
+            <div class="container">
+                <a href="index.html" class="navbar-brand">Admin</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a href="kategori.html" class="nav-link active">Kategori</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="urun.html" class="nav-link">Məhsul</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="slider.html" class="nav-link">Slayder</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="role.html" class="nav-link">İcazələr</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="kullanici.html" class="nav-link">İstifadəçi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="sifaris.html" class="nav-link">Sifariş</a>
+                        </li>
+                    </ul>
+
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Mubariz Imanov</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-item">Hesabim</a></li>
+                                <li><a href="#" class="dropdown-item">Cikis</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link">Giriş</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="register.html" class="nav-link">Hesab yarat</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow-sm border-0 rounded-4">
+
+                    <!-- Card Header -->
+                    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                        <h5 class="card-title mb-0 fw-bold">Kateqorilər</h5>
+                        <a href="kategori-ekle.html" class="btn btn-sm btn-success rounded-3">
+                            <i class="fa-solid fa-plus me-1"></i> Əlavə et
+                        </a>
+                    </div>
+
+                    <!-- Card Body -->
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-hover align-middle mb-0">
+
+                                <!-- Table Head -->
+                                <thead class="table-light text-center">
+                                    <tr>
+                                        <th>ID</th>
+                                        <th class="text-start">Kateqoriya adı</th>
+                                        <th>URL</th>
+                                        <th>Ürün sayı</th>
+                                        <th style="width: 150px;">Əməliyyat</th>
+                                    </tr>
+                                </thead>
+
+                                <!-- Table Body -->
+                                <tbody class="text-center">
+
+                                    <tr>
+                                        <td>1</td>
+                                        <td class="text-start">Telefon</td>
+                                        <td>telefon</td>
+                                        <td><span class="badge bg-primary">16</span></td>
+                                        <td>
+                                            <a href="kategori-ekle.html" class="btn btn-warning btn-sm me-1">
+                                                <i class="fa-solid fa-pen-to-square"></i>
+                                            </a>
+                                            <a href="urun.html" class="btn btn-info btn-sm me-1">
+                                                <i class="fa-solid fa-right-long"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-danger btn-sm">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>2</td>
+                                        <td class="text-start">Kamera</td>
+                                        <td>kamera</td>
+                                        <td><span class="badge bg-primary">12</span></td>
+                                        <td>
+                                            <a href="kategori-ekle.html" class="btn btn-warning btn-sm me-1">
+                                                <i class="fa-solid fa-pen-to-square"></i>
+                                            </a>
+                                            <a href="urun.html" class="btn btn-info btn-sm me-1">
+                                                <i class="fa-solid fa-right-long"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-danger btn-sm">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>3</td>
+                                        <td class="text-start">Mucik</td>
+                                        <td>mucik</td>
+                                        <td><span class="badge bg-primary">20</span></td>
+                                        <td>
+                                            <a href="kategori-ekle.html" class="btn btn-warning btn-sm me-1">
+                                                <i class="fa-solid fa-pen-to-square"></i>
+                                            </a>
+                                            <a href="urun.html" class="btn btn-info btn-sm me-1">
+                                                <i class="fa-solid fa-right-long"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-danger btn-sm">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>4</td>
+                                        <td class="text-start">Radio</td>
+                                        <td>radio</td>
+                                        <td><span class="badge bg-primary">25</span></td>
+                                        <td>
+                                            <a href="kategori-ekle.html" class="btn btn-warning btn-sm me-1">
+                                                <i class="fa-solid fa-pen-to-square"></i>
+                                            </a>
+                                            <a href="urun.html" class="btn btn-info btn-sm me-1">
+                                                <i class="fa-solid fa-right-long"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-danger btn-sm">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>5</td>
+                                        <td class="text-start">Televizor</td>
+                                        <td>televizor</td>
+                                        <td><span class="badge bg-primary">35</span></td>
+                                        <td>
+                                            <a href="kategori-ekle.html" class="btn btn-warning btn-sm me-1">
+                                                <i class="fa-solid fa-pen-to-square"></i>
+                                            </a>
+                                            <a href="urun.html" class="btn btn-info btn-sm me-1">
+                                                <i class="fa-solid fa-right-long"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-danger btn-sm">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>6</td>
+                                        <td class="text-start">Utu</td>
+                                        <td>utu</td>
+                                        <td><span class="badge bg-primary">27</span></td>
+                                        <td>
+                                            <a href="kategori-ekle.html" class="btn btn-warning btn-sm me-1">
+                                                <i class="fa-solid fa-pen-to-square"></i>
+                                            </a>
+                                            <a href="urun.html" class="btn btn-info btn-sm me-1">
+                                                <i class="fa-solid fa-right-long"></i>
+                                            </a>
+                                            <a href="#" class="btn btn-danger btn-sm">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+        integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>

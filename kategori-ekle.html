@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Roller</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-body">
+            <div class="container">
+
+                <a href="index.html" class="navbar-brand fw-bold">Admin</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <!-- Sol menu -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a href="kategori.html" class="nav-link">Kateqoriya</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="urun.html" class="nav-link">Məhsul</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="slider.html" class="nav-link">Slayder</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="role.html" class="nav-link active">İcazələr</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="kullanici.html" class="nav-link">İstifadəçi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="sifaris.html" class="nav-link">Sifariş</a>
+                        </li>
+                    </ul>
+
+                    <!-- Sağ menu -->
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+
+                        <!-- Dropdown istifadəçi -->
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                                Mubariz Imanov
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a href="#" class="dropdown-item">Hesabım</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a href="#" class="dropdown-item text-danger">Çıxış</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Əgər istifadəçi login deyilsə -->
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link">Giriş</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="register.html" class="nav-link">Hesab yarat</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="container my-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="card shadow-sm border-0 rounded-4">
+
+                    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                        <h5 class="card-title mb-0 fw-bold">Icazeler</h5>
+
+                    </div>
+
+                    <div class="card-body">
+                        <form>
+
+                            <div class="row mb-3">
+                                <label for="kategoriAdi" class="col-sm-3 col-form-label fw-semibold">
+                                    Kateqoriya adı
+                                </label>
+                                <div class="col-sm-9">
+                                    <input type="text" id="kategoriAdi" class="form-control" placeholder="Məs: Telefon">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="kategoriUrl" class="col-sm-3 col-form-label fw-semibold">
+                                    URL
+                                </label>
+                                <div class="col-sm-9">
+                                    <input type="text" id="kategoriUrl" class="form-control" placeholder="Məs: telefon">
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-sm-9 offset-sm-3">
+                                    <button type="submit" class="btn btn-success px-4">
+                                        <i class="fa-solid fa-floppy-disk me-1"></i> Yadda saxla
+                                    </button>
+                                </div>
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+        integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>
